@@ -1,0 +1,30 @@
+.Hero-container {
+    
+}
+.title__letter {
+    text-transform: uppercase;
+}
+.title__letter {
+  display: inline-block;
+}
+
+.title {
+   /* border: 1px solid green; */
+   /* position: relative; */
+   position: fixed;
+     top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.Hero-container {
+  /* border: 1px solid pink; */
+   font-family: "Urbanist", sans-serif;
+  height: 110dvh;
+  width: 100dvw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 100;
+  background: black;
+}
